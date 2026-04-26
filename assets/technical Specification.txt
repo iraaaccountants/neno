@@ -1,0 +1,80 @@
+NENO – Enterprise IT & Digital Solutions Company (Dubai)
+
+Using your teal color identity + corporate positioning
+
+🎨 ✅ 1. BRAND DESIGN SYSTEM
+🔹 Primary Palette
+Type	Color	Hex
+Primary Dark	Deep Navy	#0A1F44
+Accent	Teal Cyan	#12C7C0
+Accent Dark	Teal Hover	#0FA9A3
+Background	Light Grey	#F5F7FA
+White	Base	#FFFFFF
+Text	Dark Grey	#1A1A1A
+🔹 Gradient (Optional – Premium Touch)
+Teal Gradient:
+#12C7C0 → #0FA9A3
+🔤 ✅ 2. TYPOGRAPHY SYSTEM
+Headings:
+Font: Poppins / Inter
+Weight: 600–700 (Bold)
+Body:
+Font: Inter / Open Sans
+Weight: 400–500
+Size Scale:
+Element	Size
+H1	48–60px
+H2	36–42px
+H3	24–28px
+Body	16–18px
+📐 ✅ 3. LAYOUT SYSTEM
+Grid:
+12-column layout
+Max width: 1200px – 1400px
+Spacing:
+Section padding: 80px top/bottom
+Inner spacing: 24px–40px
+
+👉 Use LOTS of white space (enterprise feel)
+
+🧩 ✅ 4. UI COMPONENTS
+🔹 Header
+Sticky navigation
+Transparent → turns white on scroll
+CTA button: Request Proposal (Teal)
+🔹 Buttons
+Primary Button:
+Background: #12C7C0
+Text: White
+Border-radius: 6–8px
+Hover:
+Darker teal (#0FA9A3)
+Secondary Button:
+Outline style
+Border: Teal
+Text: Teal
+🔹 Cards
+Background: White
+Border-radius: 10–12px
+Shadow: Soft (very light)
+🔹 Icons
+Minimal line icons
+Color: Teal or Dark Grey
+🖼️ ✅ 5. VISUAL STYLE
+Images:
+Clean, professional
+Business-focused (Dubai market)
+Avoid stocky/cheap images
+Graphics:
+Abstract tech shapes
+Subtle gradients
+Data/technology visuals
+⚡ ✅ 6. ANIMATIONS
+
+Keep minimal:
+
+Fade-in on scroll
+Hover effects on buttons/cards
+Smooth transitions
+
+👉 No flashy animations (keep corporate)

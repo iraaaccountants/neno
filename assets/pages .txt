@@ -1,0 +1,150 @@
+NENO Website Menu Structure
+
+========================
+HEADER MENU
+========================
+
+Home
+
+Services
+  All Services
+
+  Technology Solutions
+    Web Development
+    E-commerce Solutions
+    Custom Software Development
+    CRM / ERP Solutions
+    Mobile App Development
+    Business Automation
+
+  Digital Marketing
+    Social Media Management
+    Performance Marketing (Paid Ads)
+    Search Engine Optimization (SEO)
+    Lead Generation
+    Content Marketing
+
+  Creative & Branding
+    Brand Identity & Logo Design
+    Graphic Design
+    UI/UX Design
+    Company Profile Design
+    Printing Solutions
+
+  IT Infrastructure
+    Network & WiFi Solutions
+    CCTV & Security Systems
+    Hardware Supply
+    Server & Cloud Solutions
+    Annual Maintenance (AMC)
+
+Industries
+  Industries We Serve
+    Real Estate
+    Retail & E-commerce
+    Hospitality
+    Healthcare
+    Salons & Beauty
+    SMEs & Startups
+
+Insights
+  Insights / Blog
+    Articles
+    Case Studies
+    Guides
+    News
+    Events
+
+Company
+  About NENO
+  About Us
+  Vision & Mission
+  Our Approach
+  Sustainability
+  Recognition & Awards
+  Partner Ecosystem
+  Brand Assets
+  Press Kit
+  Careers
+
+Contact
+  Contact Us
+  Request Proposal
+
+
+========================
+FOOTER MENU
+========================
+
+Company
+  About Us
+  Vision & Mission
+  Our Approach
+  Sustainability
+  Recognition & Awards
+  Partner Ecosystem
+  Brand Assets
+  Press Kit
+  Careers
+
+Services
+  Technology Solutions
+    Web Development
+    E-commerce Solutions
+    Custom Software Development
+    CRM / ERP Solutions
+    Mobile App Development
+    Business Automation
+
+  Digital Marketing
+    Social Media Management
+    Performance Marketing
+    SEO
+    Lead Generation
+    Content Marketing
+
+  Creative & Branding
+    Brand Identity
+    Graphic Design
+    UI/UX Design
+    Company Profile Design
+    Printing Solutions
+
+  IT Infrastructure
+    Networking
+    CCTV Systems
+    Hardware Supply
+    Server & Cloud
+    AMC Support
+
+Industries
+  Real Estate
+  Retail & E-commerce
+  Hospitality
+  Healthcare
+  Salons & Beauty
+  SMEs & Startups
+
+Resources
+  Portfolio
+  Project Details
+  Case Studies
+  Client Testimonials
+  Our Clients
+  FAQ
+  Insights / Blog
+  News
+  Events
+
+Legal
+  Privacy Policy
+  Terms & Conditions
+  Cookie Policy
+  HTML Sitemap
+
+Contact
+  Contact Us
+  Request Proposal
+
+Bottom
+  © 2026 Nenomedia Technology. All Rights Reserved.
